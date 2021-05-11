@@ -46,12 +46,12 @@ The header and footer will render for every path except for `/login`, `/signup`,
   - `/account/collections`
     - `CollectionsIndex`
       - `CoollectionsIndexItem`
-  - `/account/edit`
+  - `/account/about`
+    - `Profile`
     - `EditForm`
 - `/cards/new`
   - `NewFormHeader`
   - `CardForm`
-
 
 ## Modals
 - new collection
