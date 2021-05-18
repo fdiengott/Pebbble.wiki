@@ -42,6 +42,6 @@ Note: Search is a custom route that is used to search for cards either by type (
 - `PATCH /api/collections/:id` - edit a collection. Only when the curator_id matches the current user's id.
 - `DELETE /api/collections/:id` - deletes a collection. Only when the curator_id matches the current user's id. 
 
-### `collections_cards
+### `collections_cards`
 - `POST /api/collectionsCards` - adds a card to a collection
 - `DELETE /api/collectionsCards/:id` - removes a card from a collection
